@@ -1,0 +1,46 @@
+{
+  "mission_success": true,
+  "mission_time_s": 49.0,
+  "path_length_m": 53.39,
+  "explored_pct": 99.72,
+  "mapping_accuracy_pct": 91.77,
+  "mapping_iou": 0.498,
+  "localization_rmse_m": 0.08,
+  "localization_max_m": 0.461,
+  "hover_altitude_rmse_m": 0.0142,
+  "cruise_altitude_rmse_m": 0.0185,
+  "collision_episodes": 0,
+  "collision_steps": 0,
+  "target_detected": true,
+  "target_detection_frames": 62,
+  "target_localization_error_m": 0.175,
+  "target_est_xyz": [
+    17.866,
+    11.688,
+    1.101
+  ],
+  "target_true_xyz": [
+    18.0,
+    11.8,
+    1.05
+  ],
+  "battery_remaining_pct": 93.03,
+  "energy_consumed_wh": 4.64,
+  "dynamic_avoidance_events": 71,
+  "replan_count": 32,
+  "degradation_pre_err_m": 0.062,
+  "degradation_peak_err_m": 0.461,
+  "degradation_post_recovery_err_m": 0.034,
+  "scenarios_passed": {
+    "1_takeoff_and_hover": true,
+    "2_gps_denied_localization": true,
+    "3_autonomous_exploration": true,
+    "4_indoor_mapping": true,
+    "5_static_obstacle_avoidance": true,
+    "6_dynamic_obstacle_avoidance": true,
+    "7_target_detection_localization": true,
+    "8_navigation_to_target": true,
+    "9_return_home_and_landing": true,
+    "10_degradation_recovery": true
+  }
+}
